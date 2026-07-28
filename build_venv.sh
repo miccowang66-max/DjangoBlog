@@ -27,11 +27,11 @@ echo "Upgrading pip..."
 "${SCRIPT_DIR}/.venv/bin/python3" -m pip install --upgrade pip
 
 # Install dependencies
-if [ -f "${SCRIPT_DIR}/requirement.txt" ]; then
-    echo "Installing dependencies from requirement.txt..."
-    "${SCRIPT_DIR}/.venv/bin/python3" -m pip install -r "${SCRIPT_DIR}/requirement.txt"
+if [ -f "${SCRIPT_DIR}/requirements.txt" ]; then
+    echo "Installing dependencies from requirements.txt..."
+    "${SCRIPT_DIR}/.venv/bin/python3" -m pip install -r "${SCRIPT_DIR}/requirements.txt"
 else
-    echo "[WARNING] requirement.txt not found. Skipping installation."
+    echo "[WARNING] requirements.txt not found. Skipping installation."
 fi
 
 echo "=========================================="
