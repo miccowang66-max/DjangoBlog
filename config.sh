@@ -1,0 +1,10 @@
+#!/bin/sh
+# =====================================================================
+# Configuration Parameters for Database Download
+# =====================================================================
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+
+export FILE_ID="1sqIlOgvBrpDY6mTLD6cKpdvH2kt-BIRT"
+export DB_PATH="${SCRIPT_DIR}/db.sqlite3"
+export DOWNLOAD_URL="https://drive.google.com/uc?export=download&id=${FILE_ID}"
